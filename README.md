@@ -50,6 +50,17 @@ node --test
 The tests cover version comparison, MR title parsing, app resolution, the
 `deriveState` stages and ETA branches, and the Shields SVG parsing.
 
+## Deploy
+
+Cloudflare Pages serves the site directly from the repository:
+
+- project `fdroid-watch`, Git integration on `main`
+- framework preset none, build command empty, output directory `public`
+- custom domain `fdroid-watch.nextmiracle.eu`
+
+`wrangler.jsonc` records the project name and output directory. Pushes to `main`
+deploy automatically; the GitHub workflow only runs tests.
+
 ## Limits
 
 - The ETA is a rough estimate from the current build cycle (last build duration
