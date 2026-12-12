@@ -1,5 +1,7 @@
 # fdroid-watch
 
+[![tests](https://github.com/ClemPera/fdroid-watch/actions/workflows/tests.yml/badge.svg)](https://github.com/ClemPera/fdroid-watch/actions/workflows/tests.yml)
+
 A static page that shows where a given F-Droid app release is in the publishing
 pipeline, and when it will probably be published. Everything runs in the
 browser: there is no server, no build step and no runtime dependencies.
