@@ -6,6 +6,8 @@ A static page that shows where a given F-Droid app release is in the publishing
 pipeline, and when it will probably be published. Everything runs in the
 browser: there is no server, no build step and no runtime dependencies.
 
+Live at <https://fdroid-watch.nextmiracle.eu/>.
+
 ## How it works
 
 The page asks for an F-Droid app id (or an app name). It fetches app metadata,
