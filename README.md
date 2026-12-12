@@ -52,13 +52,13 @@ The tests cover version comparison, MR title parsing, app resolution, the
 
 ## Deploy
 
-Cloudflare Pages serves the site directly from the repository:
+Cloudflare Workers serves the site directly from the repository:
 
-- project `fdroid-watch`, Git integration on `main`
-- framework preset none, build command empty, output directory `public`
+- Worker `fdroid-watch`, built from `main` by Workers Builds
+- no build command; static assets are `public/`
 - custom domain `fdroid-watch.nextmiracle.eu`
 
-`wrangler.jsonc` records the project name and output directory. Pushes to `main`
+`wrangler.jsonc` sets the Worker name and asset directory. Pushes to `main`
 deploy automatically; the GitHub workflow only runs tests.
 
 ## Limits
