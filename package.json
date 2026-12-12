@@ -1,0 +1,10 @@
+{
+  "name": "fdroid-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static viewer for where an F-Droid app release is in the publishing pipeline",
+  "scripts": {
+    "test": "node --test"
+  }
+}

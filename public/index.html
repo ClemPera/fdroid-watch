@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fdroid-watch</title>
+<meta name="description" content="Where your F-Droid release is, and when it lands.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23fbfaf6'/%3E%3Ccircle cx='8' cy='8' r='3.2' fill='%230f6b57'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <h1 class="wordmark">fdroid-watch</h1>
+    <p class="tagline">where your F-Droid release is, and when it lands</p>
+  </header>
+
+  <main>
+    <form class="search" id="search-form" role="search">
+      <label class="search__label" for="app-query">App id or name</label>
+      <div class="search__row">
+        <input class="search__input" id="app-query" name="query" type="text"
+               placeholder="app id or name"
+               autocomplete="off" autocapitalize="off" spellcheck="false" required>
+        <button class="search__btn" type="submit">Check</button>
+      </div>
+      <p class="search__meta" id="search-meta"></p>
+    </form>
+
+    <section class="results" id="results" aria-live="polite" aria-busy="false">
+      <noscript><p class="state__body">fdroid-watch needs JavaScript to check an app.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav class="footer__links" aria-label="Manual checks">
+      <a id="link-package" href="https://f-droid.org/packages/" rel="noopener">package page</a>
+      <a id="link-metadata" href="https://gitlab.com/fdroid/fdroiddata/-/tree/master/metadata" rel="noopener">metadata file</a>
+      <a href="https://monitor.f-droid.org/builds/running" rel="noopener">build monitor</a>
+      <a href="https://f-droid.org/repo/status/build.json" rel="noopener">build status JSON</a>
+      <a href="https://f-droid.org/repo/status/deploy.json" rel="noopener">deploy status JSON</a>
+    </nav>
+    <p class="footer__meta" id="footer-meta"></p>
+  </footer>
+</div>
+</body>
+</html>
